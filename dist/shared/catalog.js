@@ -103,7 +103,8 @@
       tint: '#e0663f',
       progress: function (s) {
         const seen = (s && s.seen) || {};
-        return { done: Object.keys(seen).length, total: 500, unit: '張' };
+        /* 舊版抽過、後來刪掉的卡還留在 seen 裡，數字不能超過總數 */
+        return { done: Math.min(Object.keys(seen).length, 500), total: 500, unit: '張' };
       },
     },
   ];
