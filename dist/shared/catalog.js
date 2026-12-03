@@ -104,7 +104,7 @@
       progress: function (s) {
         const seen = (s && s.seen) || {};
         /* 舊版抽過、後來刪掉的卡還留在 seen 裡，數字不能超過總數 */
-        return { done: Math.min(Object.keys(seen).length, 500), total: 500, unit: '張' };
+        return { done: Math.min(Object.keys(seen).length, 492), total: 492, unit: '張' };
       },
     },
   ];
